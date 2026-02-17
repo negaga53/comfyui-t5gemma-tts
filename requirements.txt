@@ -1,0 +1,22 @@
+# Core inference dependencies for T5Gemma-TTS ComfyUI node
+# torch, torchaudio, numpy are expected from ComfyUI's environment
+
+transformers>=4.40.0
+huggingface_hub
+sentencepiece
+safetensors
+soundfile
+
+# XCodec2 audio codec (Anime-XCodec2 variant, 44.1 kHz)
+# Install from HuggingFace if not already present:
+#   pip install https://huggingface.co/NandemoGHS/Anime-XCodec2-44.1kHz-v2/resolve/main/xcodec2-0.1.7.tar.gz
+# Or for the original XCodec2 (16 kHz):
+#   pip install xcodec2==0.1.5 --no-deps
+
+# Duration estimation (phoneme-aware)
+langdetect
+g2p_en
+pypinyin
+
+# Japanese phoneme support (optional but recommended for Japanese TTS)
+# pyopenjtalk-plus[onnxruntime]
